@@ -218,3 +218,5 @@ app.add_middleware(
     allow_headers=["*"],
 )
 ```
+
+![alt text](image.png)
