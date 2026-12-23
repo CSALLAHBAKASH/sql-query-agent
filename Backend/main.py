@@ -10,7 +10,7 @@ app = FastAPI(title="SQL Query Agent API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=["http://localhost:5173", "https://sql-query-agent-kappa.vercel.app"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
